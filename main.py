@@ -1,7 +1,7 @@
 import joblib
 import pandas as pd
 from fastapi import FastAPI
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from typing import Literal
@@ -51,6 +51,11 @@ class PredictionResponse(BaseModel):
 @app.get('/')
 def serve_dashboard():
     return FileResponse(BASE_DIR / 'index.html')
+
+
+@app.get('/favicon.ico', include_in_schema=False)
+def favicon():
+    return Response(status_code=204)
 
 
 @app.post('/predict', response_model=PredictionResponse) #6.77777

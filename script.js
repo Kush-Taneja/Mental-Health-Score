@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = window.location.origin === "null" ? "http://127.0.0.1:8000" : window.location.origin;
+  const API_BASE = window.location.origin === "null" ? "https://mental-health-score-y0f3.onrender.com" : window.location.origin;
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
