@@ -2,6 +2,8 @@
 
 This project is a FastAPI-powered machine learning dashboard that predicts a mental health score from student lifestyle and social media habits. The backend serves the full dashboard, so the app runs locally and also deploys cleanly as a single web service.
 
+Live demo: [Mental Health Signal — Student Wellness Analytics](https://mental-health-score-y0f3.onrender.com/)
+
 ## Features
 
 - Interactive dashboard with validation and live result rendering
